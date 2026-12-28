@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+:root{--accent:#bbff38;--line:#282c2e;color-scheme:dark;scroll-behavior:smooth}
+body{background:#090b0d;color:#f6f7f5;font:16px/1.6 "Segoe UI",sans-serif;margin:0}
+main,nav,footer{width:min(88%,1160px);margin:auto}
+header{border-bottom:1px solid var(--line)}
+nav,footer,.brand,.btn,summary{display:flex;align-items:center}
+nav{height:82px;gap:40px;font-size:15px;font-weight:600}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover,span{color:var(--accent)}
+.brand{margin-right:auto;gap:10px;font:italic 1000 23px "Arial Black",sans-serif;letter-spacing:-1px}
+.brand img{width:44px}
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+.hero{display:grid;grid-template-columns:55% 45%;align-items:center;min-height:clamp(510px,44vw,620px);padding:36px 0}
+small{display:flex;align-items:center;gap:12px;color:var(--accent);font:bold 13px Consolas,monospace;text-transform:uppercase;letter-spacing:2px}
+small:before{content:"";width:32px;height:2px;background:currentColor}
+h1,h2,h3{line-height:1.05;letter-spacing:-.05em;margin:16px 0}
+h1{font:italic 1000 min(10.3vw,137px)/1 "Arial Black",Arial,sans-serif;letter-spacing:-.085em;margin-left:-.04em}
+h2{font-size:clamp(38px,4vw,58px);margin-bottom:36px}
+h3{font-size:30px;margin-top:0}
+p,dd{color:#adb3bc}
+.intro p,#profil p{font-size:clamp(17px,1.5vw,21px);max-width:510px;margin:0 0 32px}
+#profil p{max-width:810px}
+.btn{width:fit-content;background:var(--accent);color:#0a0c09;padding:13px 22px;gap:26px;font-weight:700;border-radius:7px}
+.btn:hover{background:white;color:black}
+.download{width:100%;margin-top:22px;justify-content:space-between;gap:8px;padding:12px 18px}
+.download span{color:inherit;display:flex;align-items:center;gap:10px;font:700 13px Consolas,monospace}
+.requirements{font-size:14px;margin:8px 0 0}
+b{font:24px Arial}
+.art{position:relative;display:grid;place-items:center;aspect-ratio:1}
+.art:before,.scope,.scope:before,.scope:after{content:"";position:absolute}
+.art:before{inset:-5%;background:radial-gradient(circle,#a6ff2225,transparent 68%),linear-gradient(#ffffff0c 1px,transparent 1px) center/36px 36px,linear-gradient(90deg,#ffffff0c 1px,transparent 1px) center/36px 36px;mask-image:radial-gradient(circle,black 42%,transparent 71%)}
+.scope,.scope:before,.scope:after{inset:10%;border:1px solid #bbff3830;border-radius:50%}
+.scope:before{inset:-4%;border-style:dashed}
+.scope:after{inset:12%}
+.art img{width:85%;position:relative;filter:drop-shadow(0 10px 24px #aaff001c)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+article{background:#101316;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.capture{display:block;cursor:zoom-in;border-bottom:1px solid var(--line);background:#0c101a}
+.capture img{display:block;width:100%;height:auto}
+.capture:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.copy{padding:clamp(20px,2.4vw,32px)}
+code{display:inline-block;padding:3px 9px;border-radius:5px;background:#202428;color:#dfe3e9;margin:3px 2px 3px 0}
+details{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}
+summary,footer{justify-content:space-between}
+summary{cursor:pointer;font-weight:600}
+summary:after{content:"+";font:24px monospace;color:var(--accent)}
+details[open] summary:after{content:"−"}
+ul{padding-left:20px;color:#c5cbd1}
+dl{display:grid;grid-template-columns:35% auto}
+dt,dd{margin:0;border-top:1px solid var(--line);padding:22px 0}
+dt{font-weight:bold;font-size:19px}
+footer{padding:30px 0;color:#adb3bc;font-size:14px}
+@media(max-width:760px){
+nav{gap:16px;font-size:13px;height:auto;flex-wrap:wrap;padding:16px 0;justify-content:center}
+.brand{font-size:18px}
+.brand img{width:33px}
+.hero,.grid,dl{grid-template-columns:1fr}
+.hero{padding:54px 0 24px}
+h1{font-size:17vw}
+small{font-size:11px;letter-spacing:1.4px}
+.art{width:min(85%,330px);margin:14px auto 0}
+section{padding:44px 0}
+dd{border:0;padding:4px 0 20px}
+dt{padding-bottom:0}
+
+}
+@media(max-width:500px){.brand{width:100%;justify-content:center}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}

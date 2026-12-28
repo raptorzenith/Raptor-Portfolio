@@ -1,0 +1,33 @@
+{
+  "schemaVersion":"1.0",
+  "id":"raptor-portfolio",
+  "name":"Raptor Portfolio",
+  "version":"1.0.0",
+  "author":"RaptorZenith",
+  "publisher":"RAPTOR",
+  "type":"web",
+  "category":"web",
+  "status":"stable",
+  "channel":"stable",
+  "description":{
+    "fr":"Portfolio de RaptorZenith avec fiches et téléchargements de Raptor Monitor et Raptor Luncher.",
+    "en":"RaptorZenith’s portfolio with project details and downloads for Raptor Monitor and Raptor Luncher."
+  },
+  "repository":"raptorzenith/Raptor-Portfolio",
+  "website":"https://www.raptordev.eu",
+  "license":"LicenseRef-RAPTOR-Proprietary",
+  "platforms":["web"],
+  "languages":["fr"],
+  "sourceEntry":"index.html",
+  "assets":{
+    "icon":"assets/raptor/icon.png",
+    "vector":"assets/raptor/icon.svg",
+    "banner":"assets/raptor/banner.png",
+    "cover":"assets/raptor/cover.png",
+    "screenshots":["assets/raptor/screenshots/accueil.png"]
+  },
+  "distribution":{"provider":"github-releases","releaseTag":"v1.0.0","packages":[]},
+  "capabilities":{"portable":false,"installable":false,"launchable":false,"updatable":false,"uninstallable":false,"repairable":false,"requiresAdmin":false,"offline":true},
+  "dependencies":["Navigateur web moderne"],
+  "links":{"documentation":"docs/RAPTOR_HUB.md","issues":"https://github.com/raptorzenith/Raptor-Portfolio/issues","changelog":"CHANGELOG.md","launch":null}
+}

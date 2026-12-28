@@ -1,0 +1,14 @@
+.env*
+*.key
+*.pem
+*.pfx
+*.log
+*.tmp
+node_modules/
+dist/
+.render/
+*.sqlite*
+data.json
+*.zip
+!Raptor-Monitor.zip
+!Raptor-Luncher.zip

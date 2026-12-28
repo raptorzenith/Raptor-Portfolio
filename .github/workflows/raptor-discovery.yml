@@ -1,0 +1,41 @@
+name: Raptor discovery
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pwsh -NoProfile -File scripts/package.ps1
+      - name: Verify release files
+        run: cd "dist/$(node -p "require('./raptor.json').distribution.releaseTag")" && sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v4
+        if: startsWith(github.ref, 'refs/tags/v')
+        with:
+          name: web
+          path: dist/
+          if-no-files-found: error
+  release:
+    needs: manifest
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: web
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$GITHUB_REF_NAME"
+          sha256sum -c SHA256SUMS.txt
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Raptor Portfolio $GITHUB_REF_NAME" --notes-file CHANGELOG.md "${flags[@]}" *.zip raptor.json CHANGELOG.md SHA256SUMS.txt

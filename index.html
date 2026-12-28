@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAPTOR — Développeur web & Windows</title>
+<meta name="description" content="Découvrez Raptor Monitor et Raptor Luncher, mes outils de surveillance réseau et de lancement d’applications Windows.">
+<link rel="alternate" type="application/json" href="raptor.json" title="Raptor Hub">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="accueil">
+<header><nav>
+<a class="brand" href="#accueil"><img src="mark.svg" alt="">RAPTOR</a>
+<a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#profil">À propos</a>
+</nav></header>
+<main>
+<section class="hero">
+<div class="intro">
+<small>Développeur web & Windows</small>
+<h1>RAPTOR<span>.</span></h1>
+<p>Je développe des outils pour surveiller mes serveurs et lancer mes jeux et applications depuis Windows.</p>
+<a class="btn" href="#projets">Voir mes projets <b>↓</b></a>
+</div>
+<div class="art" aria-hidden="true"><div class="scope"></div><img src="mark.svg" alt=""></div>
+</section>
+<section id="projets">
+<small>Portfolio</small><h2>Mes projets<span>.</span></h2>
+<div class="grid">
+<article>
+<a class="capture" href="monitor.png" target="_blank" rel="noopener" title="Agrandir dans un nouvel onglet"><img src="monitor.png" alt="Raptor Monitor — simulation de panne et graphique de latence"></a><div class="copy"><h3>Raptor Monitor</h3>
+<p>Un tableau de bord local pour suivre la disponibilité et la latence de mes services HTTP et TCP.</p>
+<code>Node.js</code> <code>SQLite</code> <code>Discord</code>
+<a class="btn download" href="Raptor-Monitor.zip" download aria-label="Télécharger Raptor Monitor (ZIP)">Télécharger <span>ZIP <b aria-hidden="true">↓</b></span></a>
+<p class="requirements">Windows · Node.js 22.13+ avec SQLite</p>
+<details><summary>Fonctionnalités</summary><ul><li>Mesures conservées pendant 30 jours.</li><li>Graphiques sur 24 heures, 7 jours ou 30 jours.</li><li>Alertes Discord en cas de panne et au retour en ligne.</li></ul></details></div>
+</article>
+<article>
+<a class="capture" href="luncher.png" target="_blank" rel="noopener" title="Agrandir dans un nouvel onglet"><img src="luncher.png" alt="Raptor Luncher — bibliothèque de démonstration avec trois jeux"></a><div class="copy"><h3>Raptor Luncher</h3>
+<p>Une bibliothèque Windows pour retrouver mes jeux et mes applications et les ouvrir depuis une seule fenêtre.</p>
+<code>PowerShell</code> <code>WPF</code>
+<a class="btn download" href="Raptor-Luncher.zip" download aria-label="Télécharger Raptor Luncher (ZIP)">Télécharger <span>ZIP <b aria-hidden="true">↓</b></span></a>
+<p class="requirements">Windows · Windows PowerShell 5.1</p>
+<details><summary>Fonctionnalités</summary><ul><li>Ajout de fichiers exécutables Windows.</li><li>Détection des jeux installés et personnalisation des jaquettes.</li><li>Lancement et retrait des entrées de la bibliothèque.</li></ul></details></div>
+</article>
+</div></section>
+<section id="competences"><small>Savoir-faire</small><h2>Mes compétences<span>.</span></h2>
+<dl>
+<dt>Interfaces web</dt><dd>HTML, CSS et JavaScript pour afficher les mesures réseau et explorer leur historique.</dd>
+<dt>Services et données</dt><dd>Node.js pour les contrôles HTTP et TCP, SQLite pour les mesures et webhooks Discord pour les alertes.</dd>
+<dt>Applications Windows</dt><dd>PowerShell et WPF pour gérer des fichiers et lancer des programmes.</dd>
+</dl></section>
+<section id="profil"><small>À propos</small><h2>Derrière RAPTOR<span>.</span></h2>
+<p>Mes projets partent de questions que je me pose au quotidien. Comment savoir quand un serveur tombe en panne sans garder un œil sur le tableau de bord ? Comment retrouver un jeu sans chercher son dossier d’installation ? Je partage ici les outils que je développe pour y répondre.</p></section>
+</main>
+<footer>© RAPTOR · RaptorZenith <a href="#accueil">Retour en haut ↑</a></footer>
+</body></html>
